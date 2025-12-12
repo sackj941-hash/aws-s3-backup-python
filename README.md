@@ -13,3 +13,4 @@ This project uploads a backup file to an AWS S3 bucket using Python and boto3.
 ## Install dependencies
 ```bash
 pip install boto3
+# aws-s3-backup-python
